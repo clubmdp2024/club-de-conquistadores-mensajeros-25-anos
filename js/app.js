@@ -1,8 +1,8 @@
 const enlaces = {
-  hojasDeVidaCanva: 'https://www.canva.com/design/REEMPLAZA_AQUI_HOJAS_DE_VIDA/view?embed',
-  cronogramaCanva: 'https://www.canva.com/design/REEMPLAZA_AQUI_CRONOGRAMA/view?embed',
+  hojasDeVidaCanva: 'https://www.canva.com/design/DAHMMTHPk7s/WS13XEA9C3FDjBMX71lx2A/view',
+  cronogramaCanva: 'https://www.canva.com/design/DAGiwU4xQdI/NYQCRaEW3v9CKKtXDqaQPQ/view',
   fotosDrive: 'https://drive.google.com/drive/folders/REEMPLAZA_AQUI_CARPETA_DE_FOTOS',
-  instagram: 'https://www.instagram.com/REEMPLAZA_AQUI_INSTAGRAM/'
+  instagram: 'https://www.instagram.com/mensa_jerosdeesperanza/'
 };
 
 const nav = [
