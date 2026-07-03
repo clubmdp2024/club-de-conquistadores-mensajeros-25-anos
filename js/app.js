@@ -1,7 +1,7 @@
 const enlaces = {
   hojasDeVidaCanva: 'https://www.canva.com/design/DAHMMTHPk7s/WS13XEA9C3FDjBMX71lx2A/view',
   cronogramaCanva: 'https://www.canva.com/design/DAGiwU4xQdI/NYQCRaEW3v9CKKtXDqaQPQ/view',
-  fotosDrive: 'https://drive.google.com/drive/folders/REEMPLAZA_AQUI_CARPETA_DE_FOTOS',
+  fotosDrive: 'https://drive.google.com/drive/folders/13iIlGThBRX8qQsu1wNalCfV6W0gNszaU',
   instagram: 'https://www.instagram.com/mensa_jerosdeesperanza/'
 };
 
@@ -11,7 +11,6 @@ const nav = [
   ['hojas-de-vida.html', 'Hojas de vida'],
   ['cronograma.html', 'Cronograma'],
   ['vision-mision-proposito.html', 'Visión / Misión'],
-  ['registro-fotografico.html', 'Registro fotográfico']
 ];
 
 function renderHeader(){
